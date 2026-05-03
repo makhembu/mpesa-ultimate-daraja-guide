@@ -1,8 +1,8 @@
-# 🏢 Customer to Business (C2B)
+# Customer to Business (C2B)
 
 The C2B API allows you to receive payments from customers. Instead of initiating the payment from your app, the user enters your Paybill or Till number on their phone manually.
 
-## 🔄 Two-Step Integration Lifecycle
+## Two-Step Integration Lifecycle
 
 Unlike STK push, setting up C2B involves two distinct steps.
 
@@ -15,10 +15,10 @@ You must register validation and confirmation URLs with Safaricom.
 #### Request Payload:
 ```json
 {
-  "ShortCode": 600999,
-  "ResponseType": "Completed",
-  "ConfirmationURL": "https://yourdomain.com/mpesa/confirmation",
-  "ValidationURL": "https://yourdomain.com/mpesa/validation"
+ "ShortCode": 600999,
+ "ResponseType": "Completed",
+ "ConfirmationURL": "https://yourdomain.com/mpesa/confirmation",
+ "ValidationURL": "https://yourdomain.com/mpesa/validation"
 }
 ```
 
@@ -36,10 +36,10 @@ To test your integration in the sandbox environment, simulate a customer enterin
 #### Request Payload:
 ```json
 {
-  "CommandID": "CustomerPayBillOnline",
-  "Amount": 100,
-  "Msisdn": "254708374100",
-  "BillRefNumber": "INV-103"
+ "CommandID": "CustomerPayBillOnline",
+ "Amount": 100,
+ "Msisdn": "254708374100",
+ "BillRefNumber": "INV-103"
 }
 ```
 

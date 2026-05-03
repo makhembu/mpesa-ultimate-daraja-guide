@@ -1,20 +1,20 @@
-# 📚 Introduction to M-Pesa Daraja 3.0
+# Introduction to M-Pesa Daraja 3.0
 
 The Safaricom Daraja API provides a programmatic interface to interact with M-Pesa. It enables applications to push payments directly to customers, receive funds, handle payouts, and query transaction statuses.
 
-## 🏛 High-Level Architecture
+## High-Level Architecture
 
 All interactions on Daraja follow a client-server architecture with RESTful patterns. The standard transaction lifecycle involves an **asynchronous pattern**:
 
 ```
 User → Your Backend → Safaricom Gateway → User's SIM ToolKit
-                          ↓
-                 Asynchronous Callback
-                          ↓
-                    Your Backend
+             ↓
+         Asynchronous Callback
+             ↓
+          Your Backend
 ```
 
-## 🚥 Environments
+## Environments
 
 Safaricom offers two main environments for developers:
 
@@ -31,7 +31,7 @@ Safaricom offers two main environments for developers:
 
 ---
 
-## 🔑 Common Concepts
+## Common Concepts
 
 - **ShortCode:** A Paybill number (e.g., 174379) or Buy Goods Till number used to accept payments.
 - **Passkey:** A secret string provided in the developer portal used to generate transaction passwords for STK Push.

@@ -1,8 +1,8 @@
-# 📈 Transaction Status
+# Transaction Status
 
 Use the Transaction Status API to query the state of a payment. This is essential for verifying a payment when callbacks are delayed or when the response is lost.
 
-## 📝 API Request Payload
+## API Request Payload
 
 - **Sandbox URL:** `https://sandbox.safaricom.co.ke/mpesa/transactionstatus/v1/query`
 - **Method:** `POST`
@@ -10,22 +10,22 @@ Use the Transaction Status API to query the state of a payment. This is essentia
 ### Request Payload Format:
 ```json
 {
-  "Initiator": "testapi",
-  "SecurityCredential": "Your_Base64_Initiator_Password",
-  "CommandID": "TransactionStatusQuery",
-  "TransactionID": "OEI2AK4V15",
-  "PartyA": 600111,
-  "IdentifierType": 4,
-  "Remarks": "Checking Payment Status",
-  "QueueTimeOutURL": "https://yourdomain.com/status/timeout",
-  "ResultURL": "https://yourdomain.com/status/result",
-  "Occasion": "Query"
+ "Initiator": "testapi",
+ "SecurityCredential": "Your_Base64_Initiator_Password",
+ "CommandID": "TransactionStatusQuery",
+ "TransactionID": "OEI2AK4V15",
+ "PartyA": 600111,
+ "IdentifierType": 4,
+ "Remarks": "Checking Payment Status",
+ "QueueTimeOutURL": "https://yourdomain.com/status/timeout",
+ "ResultURL": "https://yourdomain.com/status/result",
+ "Occasion": "Query"
 }
 ```
 
 ---
 
-## 🔑 Request Fields
+## Request Fields
 
 - **TransactionID:** The M-Pesa receipt number of the transaction you want to verify (e.g., `OEI2AK4V15`).
 - **PartyA:** The shortcode of the business that received or initiated the original payment.
@@ -39,15 +39,15 @@ Use the Transaction Status API to query the state of a payment. This is essentia
 - **Result Schema:** The actual details are sent asynchronously to your `ResultURL`.
 ```json
 {
-  "Result": {
-    "ResultCode": 0,
-    "ResultDesc": "The service request is processed successfully.",
-    "ResultParameters": {
-      "ResultParameter": [
-        { "Key": "ReceiptNo", "Value": "OEI2AK4V15" },
-        { "Key": "TransactionStatus", "Value": "Completed" }
-      ]
-    }
+ "Result": {
+  "ResultCode": 0,
+  "ResultDesc": "The service request is processed successfully.",
+  "ResultParameters": {
+   "ResultParameter": [
+    { "Key": "ReceiptNo", "Value": "OEI2AK4V15" },
+    { "Key": "TransactionStatus", "Value": "Completed" }
+   ]
   }
+ }
 }
 ```

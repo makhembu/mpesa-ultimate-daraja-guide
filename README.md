@@ -40,39 +40,39 @@ We cover 100% of the Daraja APIs including:
 
 ```
 mpesa-daraja-docs/
-  README.md                 # Project Overview and Quick Start
-  /docs
-    /getting-started
-      intro.md              # High-Level Architecture
-      auth.md               # OAuth Token Management
-    /apis
-      /stk-push
-        overview.md         # STK Flow and Callbacks
-        request.md          # Payload details
-        response.md         # Response samples
-        callbacks.md        # Callback schemas
-        errors.md           # STK-specific errors
-        examples.md         # Implementation Snippets
-      /c2b
-      /b2c
-      /transaction-status
-      /reversal
-      /account-balance
-      /b2b
-      /bill-manager
-      /qr-code
-      /tax-remittance
-      /business-to-pochi
-      /ratiba
-  /guides
-    stk-flow-explained.md   # Advanced STK Logic
-    mpesa-callbacks-explained.md
-    common-errors.md
-    sandbox-vs-production.md
-  /examples
-    nodejs.md               # Ready-to-use Node.js client
-    python.md               # Python Requests snippets
-    curl.md                 # Direct command line examples
+ README.md         # Project Overview and Quick Start
+ /docs
+  /getting-started
+   intro.md       # High-Level Architecture
+   auth.md        # OAuth Token Management
+  /apis
+   /stk-push
+    overview.md     # STK Flow and Callbacks
+    request.md     # Payload details
+    response.md     # Response samples
+    callbacks.md    # Callback schemas
+    errors.md      # STK-specific errors
+    examples.md     # Implementation Snippets
+   /c2b
+   /b2c
+   /transaction-status
+   /reversal
+   /account-balance
+   /b2b
+   /bill-manager
+   /qr-code
+   /tax-remittance
+   /business-to-pochi
+   /ratiba
+ /guides
+  stk-flow-explained.md  # Advanced STK Logic
+  mpesa-callbacks-explained.md
+  common-errors.md
+  sandbox-vs-production.md
+ /examples
+  nodejs.md        # Ready-to-use Node.js client
+  python.md        # Python Requests snippets
+  curl.md         # Direct command line examples
 ```
 
 ---
@@ -84,27 +84,27 @@ In a rush? Here is a minimal valid example to prompt an STK PIN menu on a user's
 ### 1. Generate an Authorization Token
 ```bash
 curl -X GET "https://sandbox.safaricom.co.ke/oauth/v1/generate?grant_type=client_credentials" \
-     -H "Authorization: Basic Base64(ConsumerKey:ConsumerSecret)"
+   -H "Authorization: Basic Base64(ConsumerKey:ConsumerSecret)"
 ```
 
 ### 2. Initiate STK Push
 ```bash
 curl -X POST "https://sandbox.safaricom.co.ke/mpesa/stkpush/v1/processrequest" \
-     -H "Authorization: Bearer YOUR_ACCESS_TOKEN" \
-     -H "Content-Type: application/json" \
-     -d '{
-        "BusinessShortCode": 174379,
-        "Password": "MTc0Mzc5YmZiMjc5ZjlhYTliZGJjZjE1OGU5N2RkNzFhNDY3Y2QyZTBjODkzMDU5YjEwZjc4Zjc4YTQ2M2U2M2YwSI====",
-        "Timestamp": "20260503140510",
-        "TransactionType": "CustomerPayBillOnline",
-        "Amount": 1,
-        "PartyA": 254708374100,
-        "PartyB": 174379,
-        "PhoneNumber": 254708374100,
-        "CallBackURL": "https://yourdomain.com/mpesa/callback",
-        "AccountReference": "INV-001",
-        "TransactionDesc": "Test Payment"
-     }'
+   -H "Authorization: Bearer YOUR_ACCESS_TOKEN" \
+   -H "Content-Type: application/json" \
+   -d '{
+    "BusinessShortCode": 174379,
+    "Password": "MTc0Mzc5YmZiMjc5ZjlhYTliZGJjZjE1OGU5N2RkNzFhNDY3Y2QyZTBjODkzMDU5YjEwZjc4Zjc4YTQ2M2U2M2YwSI====",
+    "Timestamp": "20260503140510",
+    "TransactionType": "CustomerPayBillOnline",
+    "Amount": 1,
+    "PartyA": 254708374100,
+    "PartyB": 174379,
+    "PhoneNumber": 254708374100,
+    "CallBackURL": "https://yourdomain.com/mpesa/callback",
+    "AccountReference": "INV-001",
+    "TransactionDesc": "Test Payment"
+   }'
 ```
 
 ---

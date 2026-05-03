@@ -1,8 +1,8 @@
-# 📱 M-Pesa Express (STK Push) - Request Structure
+# M-Pesa Express (STK Push) - Request Structure
 
 This page breaks down the required payload structure for generating a successful STK Push.
 
-## 📝 Request Schema
+## Request Schema
 
 - **Method:** `POST`
 - **Sandbox URL:** `https://sandbox.safaricom.co.ke/mpesa/stkpush/v1/processrequest`
@@ -26,7 +26,7 @@ This page breaks down the required payload structure for generating a successful
 
 ---
 
-## 🔐 Password Generation Logic
+## Password Generation Logic
 
 The `Password` field is the single biggest source of errors in Daraja integrations. To generate it correctly:
 

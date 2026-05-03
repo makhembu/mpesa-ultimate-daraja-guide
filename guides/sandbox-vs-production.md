@@ -1,6 +1,6 @@
 # 🧪 Sandbox vs. Production Environment
 
-## ⚖ Comparison Matrix
+## Comparison Matrix
 
 | Aspect | Sandbox Environment | Production Environment |
 | :--- | :--- | :--- |
@@ -9,7 +9,7 @@
 | **Whitelisting** | Open to all IPs | Strictly whitelisted IPs |
 | **Certificates** | Optional | Required for secure payouts |
 
-## 🚀 Go-Live Steps
+## Go-Live Steps
 1. Navigate to the Daraja Developer Portal and select "Go Live".
 2. Fill out the application, enter your production callback URLs, and sign your terms.
 3. Replace sandbox API keys and URLs with your production credentials.

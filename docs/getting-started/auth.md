@@ -1,8 +1,8 @@
-# 🔐 Authorization API
+# Authorization API
 
 All M-Pesa Daraja requests require a Bearer OAuth 2.0 access token passed via the HTTP header.
 
-## 🔑 Generating a Token
+## Generating a Token
 
 To generate a token, you must authenticate using your **Consumer Key** and **Consumer Secret**.
 
@@ -19,12 +19,12 @@ Accept: application/json
 
 ---
 
-## 💻 Code Examples
+## Code Examples
 
 ### cURL
 ```bash
 curl -X GET "https://sandbox.safaricom.co.ke/oauth/v1/generate?grant_type=client_credentials" \
-  -H "Authorization: Basic eW91cl9jb25zdW1lcl9rZXk6eW91cl9jb25zdW1lcl9zZWNyZXQ="
+ -H "Authorization: Basic eW91cl9jb25zdW1lcl9rZXk6eW91cl9jb25zdW1lcl9zZWNyZXQ="
 ```
 
 ### Node.js (Fetch)
@@ -34,15 +34,15 @@ const consumerSecret = "YOUR_CONSUMER_SECRET";
 const auth = Buffer.from(`${consumerKey}:${consumerSecret}`).toString("base64");
 
 async function getToken() {
-  const response = await fetch("https://sandbox.safaricom.co.ke/oauth/v1/generate?grant_type=client_credentials", {
-    method: "GET",
-    headers: {
-      "Authorization": `Basic ${auth}`
-    }
-  });
-  
-  const data = await response.json();
-  return data.access_token;
+ const response = await fetch("https://sandbox.safaricom.co.ke/oauth/v1/generate?grant_type=client_credentials", {
+  method: "GET",
+  headers: {
+   "Authorization": `Basic ${auth}`
+  }
+ });
+ 
+ const data = await response.json();
+ return data.access_token;
 }
 ```
 
@@ -58,10 +58,10 @@ auth_string = f"{consumer_key}:{consumer_secret}"
 auth_encoded = base64.b64encode(auth_string.encode()).decode()
 
 def get_token():
-    url = "https://sandbox.safaricom.co.ke/oauth/v1/generate?grant_type=client_credentials"
-    headers = {"Authorization": f"Basic {auth_encoded}"}
-    response = requests.get(url, headers=headers)
-    return response.json()["access_token"]
+  url = "https://sandbox.safaricom.co.ke/oauth/v1/generate?grant_type=client_credentials"
+  headers = {"Authorization": f"Basic {auth_encoded}"}
+  response = requests.get(url, headers=headers)
+  return response.json()["access_token"]
 ```
 
 ---

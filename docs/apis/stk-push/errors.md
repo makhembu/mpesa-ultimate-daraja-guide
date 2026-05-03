@@ -1,8 +1,8 @@
-# 📱 M-Pesa Express (STK Push) - Common Errors
+# M-Pesa Express (STK Push) - Common Errors
 
 When working with STK Push, you may encounter both synchronous errors (from initial request) and asynchronous errors (from callback).
 
-## 🛑 Synchronous Error Codes
+## Synchronous Error Codes
 
 | Error Code | Meaning | Fix / Solution |
 | :--- | :--- | :--- |
@@ -12,7 +12,7 @@ When working with STK Push, you may encounter both synchronous errors (from init
 
 ---
 
-## 🛑 Callback Result Codes
+## Callback Result Codes
 
 | Result Code | Meaning | Developer Notes |
 | :--- | :--- | :--- |
