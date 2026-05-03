@@ -1,50 +1,53 @@
-# 🚀 M-Pesa Daraja Ultimate Developer Documentation
+# M-Pesa Daraja Ultimate Developer Documentation
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](http://makeapullrequest.com)
-[![Maintenance](https://img.shields.io/badge/Maintained%3F-yes-green.svg)](https://github.com/your-username/mpesa-daraja-ultimate-docs/graphs/commit-activity)
 
-The absolute best developer-first documentation repository for Safaricom's **M-Pesa Daraja 3.0 API**. Built for real-world production integrations, this guide clears the confusing corporate wording and fills the gaps of the official docs.
+The absolute best developer-first documentation repository for Safaricom's M-Pesa Daraja 3.0 API. Built for real-world production integrations, this guide clears the confusing corporate wording and fills the gaps of the official docs.
 
 ---
 
-## 💡 Why This Repo Exists
+## Why This Repo Exists
 
 While Safaricom's official portal provides the raw endpoints, many developers struggle with:
-- **Asynchronous Flow Management:** Understanding when to use polling vs listening to callbacks.
-- **Dynamic Security Generation:** Confusing base64 generation and timestamp formatting rules.
-- **Production Readiness:** Handling unexpected downtime, retries, and timing issues.
+- Asynchronous Flow Management: Understanding when to use polling vs listening to callbacks.
+- Dynamic Security Generation: Confusing base64 generation and timestamp formatting rules.
+- Production Readiness: Handling unexpected downtime, retries, and timing issues.
 
 This repository exists to bridge the gap, offering clear markdown breakdowns, comprehensive curl & code examples, flow diagrams, and real-world implementation notes.
 
 ---
 
-## 🎯 Features & Coverage
+## Features and Coverage
 
-We cover **100%** of the Daraja APIs including:
-- 🔐 **OAuth 2.0 Auth**
-- 📱 **M-Pesa Express (STK Push)**
-- 🏢 **Customer to Business (C2B)**
-- 👤 **Business to Customer (B2C)**
-- 📈 **Transaction Status & Balance Queries**
-- 🤝 **Business to Business (B2B)**
-- 🧾 **Bill Manager & Invoicing**
-- 💸 **Reversals & Standing Orders**
+We cover 100% of the Daraja APIs including:
+- OAuth 2.0 Auth
+- M-Pesa Express (STK Push)
+- Customer to Business (C2B)
+- Business to Customer (B2C)
+- Transaction Status and Balance Queries
+- Business to Business (B2B)
+- Bill Manager and Invoicing
+- Reversals and Standing Orders
+- QR Code Generation
+- Tax Remittance
+- Business to Pochi
+- M-Pesa Ratiba
 
 ---
 
-## 🧱 Repository Structure
+## Repository Structure
 
 ```
 mpesa-daraja-docs/
-  README.md                 # Project Overview & Quick Start
+  README.md                 # Project Overview and Quick Start
   /docs
     /getting-started
       intro.md              # High-Level Architecture
       auth.md               # OAuth Token Management
     /apis
       /stk-push
-        overview.md         # STK Flow & Callbacks
+        overview.md         # STK Flow and Callbacks
         request.md          # Payload details
         response.md         # Response samples
         callbacks.md        # Callback schemas
@@ -57,6 +60,10 @@ mpesa-daraja-docs/
       /account-balance
       /b2b
       /bill-manager
+      /qr-code
+      /tax-remittance
+      /business-to-pochi
+      /ratiba
   /guides
     stk-flow-explained.md   # Advanced STK Logic
     mpesa-callbacks-explained.md
@@ -70,7 +77,7 @@ mpesa-daraja-docs/
 
 ---
 
-## 🚀 Quick Start (STK Push)
+## Quick Start (STK Push)
 
 In a rush? Here is a minimal valid example to prompt an STK PIN menu on a user's phone.
 
@@ -102,13 +109,13 @@ curl -X POST "https://sandbox.safaricom.co.ke/mpesa/stkpush/v1/processrequest" \
 
 ---
 
-## 🤝 Contribution Guidelines
+## Contribution Guidelines
 Found a typo, an updated endpoint, or a missing error code? 
 1. Fork the repo.
-2. Add your updates to the relevant `.md` file in `docs/` or `guides/`.
+2. Add your updates to the relevant .md file in docs/ or guides/.
 3. Open a Pull Request!
 
 ---
 
-## ⚠️ Disclaimer
-This documentation is maintained independently by the open-source community for developer convenience. It is not an official Safaricom PLC publication. For real production credentials and final verification, always consult the [Official Safaricom Daraja Portal](https://developer.safaricom.co.ke).
+## Disclaimer
+This documentation is maintained independently by the open-source community for developer convenience. It is not an official Safaricom PLC publication. For real production credentials and final verification, always consult the Official Safaricom Daraja Portal.
